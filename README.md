@@ -2,7 +2,7 @@
 
 <img src="hero.svg" width="100%" alt="Mohit Sheth. 3,000+ audience at the AURA launch, featured in the Times of India, coded 2 humanoids by 16, started coding at 9."/>
 
-<h3>Studying at the intersection of math, problem solving and Python coding</h3>
+<h3>High school student building robots and software in Python</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=500&color=58A6FF&center=true&vCenter=true&width=700&lines=Head+Coder+on+the+AURA+humanoid+%F0%9F%A4%96;Featured+in+the+Times+of+India+%F0%9F%93%B0;Silver+and+Bronze+at+WRO+%F0%9F%8F%85;Python+%7C+OpenCV+%7C+Machine+Learning+%F0%9F%90%8D;Built+Rail-Guard%2C+solo+%F0%9F%9A%86;Founder+of+Quorum+%E2%8F%B0" alt="Typing animation" />
 
@@ -35,7 +35,7 @@ I've led the coding on two face-recognizing robots with my school teams, built a
 
 ## 🏆 Achievements
 
-- **Head Coder and Team Lead, AURA** (my school's first student-built humanoid robot). Built the entire GUI and every feature in it, taught my teammates Python and delegated their parts. Finished the coding ahead of the annual day deadline and helped the other teams finish theirs. Launched in front of 3,000+ parents and students at Blitzing 2025.
+- **Head Coder and Team Lead, AURA** (my school's first student-built humanoid robot). Designed and built the entire GUI. Led a team of 6, taught teammates Python and delegated their parts. Finished the coding ahead of the annual day deadline and helped the other teams finish theirs. Launched in front of 3,000+ parents and students at Blitzing 2025.
 - **Featured in the Times of India Education Guide**, 17 Dec 2025, for AURA.
 - **WRO Future Innovators:** team lead and coder for Soul Sync. Silver in the online round, bronze at regionals.
 - **World Robot Olympiad event team:** invited after competing. Helped evaluate 42 teams, shadow-judged 12 projects, sat in on the meeting that chose the 6 teams going to nationals, and gave the closing speech.
