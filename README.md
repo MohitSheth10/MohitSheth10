@@ -59,9 +59,46 @@ How I work: I build the smallest version that runs, test it on real data, and ke
 
 ## Tech
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,opencv,sqlite,arduino,raspberrypi,html,css,git,github,vscode" alt="Tech icons"/>
-</div>
+#### Languages
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python"/><br/>Python</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite"/><br/>SQLite</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5"/><br/>HTML5</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3"/><br/>CSS3</td>
+</tr>
+</table>
+
+#### Computer vision and data
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="48" height="48" alt="OpenCV"/><br/>OpenCV</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" width="48" height="48" alt="Keras"/><br/>Keras</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/><br/>NumPy</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/><br/>Pandas</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib"/><br/>Matplotlib</td>
+</tr>
+</table>
+
+#### Hardware
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="48" height="48" alt="Arduino"/><br/>Arduino</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg" width="48" height="48" alt="Raspberry Pi"/><br/>Raspberry Pi</td>
+</tr>
+</table>
+
+#### Tools
+
+<table>
+<tr>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git"/><br/>Git</td>
+<td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code"/><br/>VS Code</td>
+</tr>
+</table>
 
 | Area | Tools |
 |---|---|
