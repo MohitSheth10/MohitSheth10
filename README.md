@@ -27,7 +27,7 @@
 
 I write Python to solve problems and use math to test whether the solution works. I've been coding since 3rd grade (LEGO EV3 block coding first, then Python) and I'm halfway through Harvard's CS50 Python.
 
-I've led the coding on two face-recognizing robots with my school teams, built a sensor rig that detects loose railway bolts, and run a 1.3k-member online community with a staff of about 40.
+I've led the coding on two face-recognizing robots with my school teams, built a sensor rig that detects loose railway bolts, and run a 1.5k-member online community with a staff of about 40.
 
 How I work: I build the smallest version that runs, test it on real data, and keep a log of what failed. Rail-Guard and Quorum both have one in their docs.
 
@@ -41,7 +41,7 @@ How I work: I build the smallest version that runs, test it on real data, and ke
 - World Robot Olympiad event team: invited after competing. Helped evaluate 42 teams, shadow-judged 12 projects, sat in on the meeting that chose the 6 teams going to nationals, and gave the closing speech.
 - Rail-Guard (individual project): I built a sensor rig that detects loose railway bolts from vibration data, including the electronics and the analysis software. The test data supported the hypothesis.
 - 2nd place at Codeferno, an interschool coding competition, as a 10th grader against 11th and 12th graders.
-- Founded Quorum, a Discord scheduling bot I built in 10th grade, and Origin, a 1.3k-member community with a staff of about 40 and a full event calendar. I run hosting, hiring and the events.
+- Founded Quorum, a Discord scheduling bot I built in 10th grade, and Origin, a 1.5k-member community with a staff of about 40 and a full event calendar. I run hosting, hiring and the events.
 
 ---
 
