@@ -4,7 +4,7 @@
 
 <h3>Studying at the intersection of math, problem solving and Python coding</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=500&color=58A6FF&center=true&vCenter=true&width=700&lines=Head+Coder+on+the+AURA+humanoid;Featured+in+the+Times+of+India;Silver+and+Bronze+at+WRO;Python+%7C+OpenCV+%7C+Machine+Learning;Built+Rail-Guard%2C+an+individual+project;Founder+of+Quorum" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=500&color=58A6FF&center=true&vCenter=true&width=900&lines=Head+Coder+on+the+AURA+humanoid;Featured+in+the+Times+of+India;Silver+and+Bronze+at+WRO;Python+%7C+OpenCV+%7C+Machine+Learning;Rail-Guard+selected+for+the+Indian+National+Science+and+Engineering+Fair;Founder+of+Quorum" alt="Typing animation" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=byte-razer&label=Profile+Views&style=flat-square&color=58A6FF" alt="Profile views"/>
